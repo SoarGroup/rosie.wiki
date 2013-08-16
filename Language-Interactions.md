@@ -7,6 +7,7 @@
 * Close the pantry.
 * Turn the stove on.
 * Tun the stove off.
+
 ### Learnable
 * Move the green object to the garbage.
 * Move the green object to the right of the garbage.
@@ -18,3 +19,8 @@
 * Organize the pantry.
 * Set the table.
 * Clean the kitchen.
+
+## Goal descriptions
+* The goal is the green object is in the pantry.
+* The green object is in the pantry.
+* The goal is the green object is in the pantry and the pantry is closed.
