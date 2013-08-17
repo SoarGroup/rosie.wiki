@@ -1,1 +1,1 @@
-[Problem Spaces](https://github.com/InstructoSoar/rosie/wiki/Agent-Design)
+[Problem Spaces](https://github.com/InstructoSoar/rosie/wiki/Problem-Spaces)
