@@ -1,3 +1,8 @@
 [[https://github.com/InstructoSoar/rosie/wiki/Language-Interactions][Language interactions]]
 
 [[https://github.com/InstructoSoar/rosie/wiki/Agent-Design][Agent Design]]
+
+## Installing and Running Rosie  
+[Installing Perceptual System](https://github.com/InstructoSoar/rosie/wiki/Installing-Perceptual-System)    
+[Installing Rosie](https://github.com/InstructoSoar/rosie/wiki/Installing-Rosie)    
+[Running Rosie](https://github.com/InstructoSoar/rosie/wiki/Running-Rosie)
