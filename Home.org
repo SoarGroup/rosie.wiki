@@ -2,7 +2,7 @@
 
 [[https://github.com/InstructoSoar/rosie/wiki/Agent-Design][Agent Design]]
 
-## Installing and Running Rosie  
+** Installing and Running Rosie  
 
 [[https://github.com/InstructoSoar/rosie/wiki/Installing-Perceptual-System][Installing Perceptual System]] 
    
