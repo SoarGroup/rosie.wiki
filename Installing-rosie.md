@@ -13,7 +13,7 @@ Instructions for installing Soar is found [here](http://code.google.com/p/soar/w
 ### Necessary Packages
     sudo apt-get install openjdk-6-jdk swig build-essential python-all-dev scons
 ### Installation
-(Note: for now install from the SVS branch)
+(Note: for now install from the SVS branch)    
     svn checkout http://soar.googlecode.com/svn/branches/SVS SoarSuite
     cd SoarSuite
     scons
