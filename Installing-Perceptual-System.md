@@ -1,8 +1,8 @@
 This wiki gives information on how to get the perceptual/motor system for the Rosie project at the University of Michigan. Installation is targeted towards Ubuntu. Installation is all done from the $HOME directory which you can change as desired. Environment variables should be added to ~/.bashrc
 
 ## Navigation  
-[Installing Perceptual System](https://github.com/InstructoSoar/rosie/wiki/Installing-Perceptual-System)
-[Installing Rosie](https://github.com/InstructoSoar/rosie/wiki/Installing-Rosie)
+[Installing Perceptual System](https://github.com/InstructoSoar/rosie/wiki/Installing-Perceptual-System)    
+[Installing Rosie](https://github.com/InstructoSoar/rosie/wiki/Installing-Rosie)    
 [Running Rosie](https://github.com/InstructoSoar/rosie/wiki/Running-Rosie)
 ***
 
