@@ -4,6 +4,8 @@
 
 ## Installing and Running Rosie  
 
-[[https://github.com/InstructoSoar/rosie/wiki/Installing-Perceptual-System][Installing Perceptual System]]    
+[[https://github.com/InstructoSoar/rosie/wiki/Installing-Perceptual-System][Installing Perceptual System]] 
+   
 [[https://github.com/InstructoSoar/rosie/wiki/Installing-Rosie][Installing Rosie]]    
+
 [[https://github.com/InstructoSoar/rosie/wiki/Running-Rosie][Running Rosie]]
