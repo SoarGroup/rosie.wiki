@@ -58,10 +58,10 @@ OpenKinect installation instructions can be found [here] (http://openkinect.org/
 ### Testing
 If the kinect is connected you can view it using `sudo glview`
 ***
-## abolt
+## Rosie Perceptual System
 ### Installation
-    git clone https://github.com/amininger/abolt abolt
-    cd abolt/java
+    git clone git://umbrella.eecs.umich.edu/mininger/home/probcog2.git probcog
+    cd probcog/java
     ant
 ### Environment Variables
-    export CLASSPATH=$CLASSPATH:$HOME/abolt/java/abolt.jar
+    export CLASSPATH=$CLASSPATH:$HOME/probcog/java/probcog.jar
