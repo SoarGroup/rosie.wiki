@@ -81,8 +81,6 @@ Examples of running probcog (Assuming inside $HOME/probcog):
 
     java probcog.gui.PerceptionGUI -c config/probcog.config.local -w worlds/simple.world -p    <- Perfect Sim
     java probcog.gui.PerceptionGUI -c config/probcog.config.local -w worlds/empty.world -k -a  <- Real world
-    java abolt.bolt.Bolt -w bolt.world -c bolt.config            <- Simulator only
-    java abolt.bolt.Bolt -w empty.world -c bolt.config -a -k     <- Using the arm and kinect
 
 
 ## Step 5: Running Rosie
