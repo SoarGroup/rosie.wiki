@@ -30,22 +30,20 @@ The github page for SVS is [here](https://github.com/jzxu/SVS)
     cd $HOME/SoarSuite/Core
     git clone https://github.com/jzxu/SVS.git SVS
     cd SVS
-    git checkout -b bolt origin/bolt
-    cp patch ../../
+    git checkout -b rosie origin/rosie
     cd ../../
-    patch -p0 < patch
     scons
 ***
-## SBolt
+## Rosie
 ### Environment Variables
     export CLASSPATH=$CLASSPATH:$SOAR_HOME/java/sml.jar:$SOAR_HOME/SoarJavaDebugger.jar
-### LGSoar
-    git clone [SoarTech repo URL] sbolt
-    cd $HOME/stbolt/language
+    export CLASSPATH=$CLASSPATH:$HOME/rosie/java/language/lgsoar.jar:$HOME/rosie/java/insoar.jar
+### Installation
+    git clone https://github.com/InstructoSoar/rosie.git
+    cd rosie/java/language
     ant
-### Environment Variables
-    export CLASSPATH=$CLASSPATH:$HOME/sbolt/language/lgsoar.jar:$HOME/sbolt/sbolt.jar
-### SBolt
-    cd $HOME/sbolt
+    cd ../
     ant
+### Running Rosie
+[Next Page](https://github.com/InstructoSoar/rosie/wiki/Running-Rosie)
     
