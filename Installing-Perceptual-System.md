@@ -32,7 +32,9 @@ The april wiki and installation instructions can be found [here](http://april.ee
 (See those for LCM)
 ### Installation
     git clone git://april.eecs.umich.edu/home/git/april.git
-    cd april/java
+    cd april/src
+    make
+    cd ../java
     ant
 ### Environment Variables
     export CLASSPATH=$CLASSPATH:$HOME/april/java/april.jar
@@ -44,8 +46,7 @@ If it all works you should be able to run `java april.vis.VisTest`
 ## libfreenect
 OpenKinect installation instructions can be found [here] (http://openkinect.org/wiki/Getting_Started)
 ### Necessary Packages
-    sudo apt-get install git-core cmake libglut3-dev pkg-config build-essential libxmu-dev libxi-dev libusb-1.0-0-dev
-(If it can't find libglut3-dev then install freeglut3-dev instead)
+    sudo apt-get install git-core cmake freeglut3-dev pkg-config build-essential libxmu-dev libxi-dev libusb-1.0-0-dev
 ### Installation
     git clone git://github.com/OpenKinect/libfreenect.git
     cd libfreenect
@@ -60,7 +61,7 @@ If the kinect is connected you can view it using `sudo glview`
 ***
 ## Rosie Perceptual System
 ### Installation
-    git clone git://umbrella.eecs.umich.edu/mininger/home/probcog2.git probcog
+    git clone git://umbrella.eecs.umich.edu/home/mininger/probcog2.git probcog
     cd probcog/java
     ant
 ### Environment Variables
