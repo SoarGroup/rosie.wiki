@@ -12,7 +12,7 @@ This wiki gives information on how to get the perceptual/motor system for the Ro
 The LCM googlecode page and installation instructions can be found [here](http://code.google.com/p/lcm/wiki/BuildInstructions)
 ### Necessary Packages (LCM and April)
     sudo apt-get install build-essential git-core ant subversion gtk-doc-tools libglib2.0-dev 
-    libusb-1.0-0-dev gv libncurses-dev openjdk-6-jdk autopoint libgl1-mesa-dev libpng12-dev
+    libusb-1.0-0-dev gv libncurses-dev openjdk-6-jdk autopoint libgl1-mesa-dev libpng12-dev libdc1394-22-dev
 
 ### Installation
     svn checkout http://lcm.googlecode.com/svn/trunk lcm
