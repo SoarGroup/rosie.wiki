@@ -8,31 +8,25 @@ This wiki gives information on how to get and install the Soar portion of the Ro
 
 # Installation
 ***
-## Soar
+## Soar + SVS
 Instructions for installing Soar is found [here](http://code.google.com/p/soar/wiki/BuildLinux)
+The github page for SVS is [here](https://github.com/jzxu/SVS)
 ### Necessary Packages
     sudo apt-get install openjdk-6-jdk swig build-essential python-all-dev scons
 ### Installation
 (Note: for now install from the SVS branch)  
-  
     svn checkout http://soar.googlecode.com/svn/branches/SVS SoarSuite
-    cd SoarSuite
+    cd SoarSuite/Core
+    git clone https://github.com/jzxu/SVS.git SVS
+    cd SVS
+    git checkout -b rosie origin/rosie
+    cd ../../
     scons
 ### Environment Variables
     export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/SoarSuite/out/
     export SOAR_HOME=$HOME/SoarSuite/out/
 ### Testing
 Change into the SoarSuite/out folder and run `java -jar SoarJavaDebugger.jar` to launch the debugger
-***
-## SVS
-The github page for SVS is [here](https://github.com/jzxu/SVS)
-### Installation
-    cd $HOME/SoarSuite/Core
-    git clone https://github.com/jzxu/SVS.git SVS
-    cd SVS
-    git checkout -b rosie origin/rosie
-    cd ../../
-    scons
 ***
 ## Rosie
 ### Environment Variables
