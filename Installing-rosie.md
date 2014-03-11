@@ -14,7 +14,7 @@ The github page for SVS is [here](https://github.com/jzxu/SVS)
 ### Necessary Packages
     sudo apt-get install openjdk-6-jdk swig build-essential python-all-dev scons
 ### Installation
-    (Note: for now install from the SVS branch)  
+(Note: for now install from the SVS branch)  
     svn checkout http://soar.googlecode.com/svn/branches/SVS SoarSuite`
     cd SoarSuite/Core`
     git clone https://github.com/jzxu/SVS.git SVS`
