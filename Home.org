@@ -1,6 +1,5 @@
-[[https://github.com/InstructoSoar/rosie/wiki/Language-Interactions][Language interactions]]
-
-[[https://github.com/InstructoSoar/rosie/wiki/Agent-Design][Agent Design]]
+** Agent Design
+[[https://github.com/InstructoSoar/rosie/wiki/Problem-Spaces][Problem Spaces]]
 
 ** Installing and Running Rosie  
 
@@ -9,3 +8,6 @@
 [[https://github.com/InstructoSoar/rosie/wiki/Installing-Rosie][Installing Rosie]]    
 
 [[https://github.com/InstructoSoar/rosie/wiki/Running-Rosie][Running Rosie]]
+
+** Supported Interactions
+[[https://github.com/InstructoSoar/rosie/wiki/Language-Interactions][Language interactions]]
