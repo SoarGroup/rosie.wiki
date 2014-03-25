@@ -1,5 +1,6 @@
 ** Agent Design
 [[https://github.com/InstructoSoar/rosie/wiki/Philosophy][Philosophy]]
+
 [[https://github.com/InstructoSoar/rosie/wiki/Problem-Spaces][Problem Spaces]]
 
 ** Installing and Running Rosie  
