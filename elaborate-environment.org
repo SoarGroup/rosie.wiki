@@ -1,3 +1,8 @@
-Contains rules to generate a symbolic state of the environment. It elaborates the following state attributes
-* =open=: stove, pantry
-* =
+Contains rules to generate a symbolic state of the environment under =s1 ^environment=. It elaborates the following state attributes
+- =open/close=: stove, pantry
+- =on/off=: stove
+- =cooked=: chicken
+- =clear=: any block that is does not have any other block on it
+- =grabbed=: object in the arm
+
+The =environment= attribute is copied down to all substates that are connected to =io=.
