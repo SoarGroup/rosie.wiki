@@ -1,0 +1,1 @@
+Contains proposal rules for primitive actions =open, close, activate, stop, pick-up, put-down, point=.
