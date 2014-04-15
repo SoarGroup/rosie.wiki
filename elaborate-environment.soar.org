@@ -1,4 +1,5 @@
-Contains rules to generate a symbolic state of the environment under =s1 ^environment=. It elaborates the following state attributes
+Contains rules to generate a symbolic state of the environment under =s1 ^environment=. Currently, the state is elaborated directly from values on the =io-link=. 
+It elaborates the following state attributes.
 - =open/close=: stove, pantry
 - =on/off=: stove
 - =cooked=: chicken
