@@ -5,7 +5,7 @@
 
 ** Installing and Running Rosie  
    
-[[https://github.com/InstructoSoar/rosie/wiki/Installing-Rosie][Installing Rosie]]    
+[[https://github.com/InstructoSoar/rosie/wiki/Installing][Installing Rosie]]    
 
 [[https://github.com/InstructoSoar/rosie/wiki/Running-Rosie][Running Rosie]]
 
