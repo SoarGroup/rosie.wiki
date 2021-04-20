@@ -1,13 +1,13 @@
 ** Agent Design
-[[https://github.com/InstructoSoar/rosie/wiki/Philosophy][Philosophy]]
+[[https://github.com/soargroup/rosie/wiki/Philosophy][Philosophy]]
 
-[[https://github.com/InstructoSoar/rosie/wiki/Problem-Spaces][Problem Spaces]]
+[[https://github.com/soargroup/rosie/wiki/Problem-Spaces][Problem Spaces]]
 
 ** Installing and Running Rosie  
    
-[[https://github.com/InstructoSoar/rosie/wiki/Installing][Installing Rosie]]    
+[[https://github.com/soargroup/rosie/wiki/Installing][Installing Rosie]]    
 
-[[https://github.com/InstructoSoar/rosie/wiki/Running-Rosie][Running Rosie]]
+[[https://github.com/soargroup/rosie/wiki/Running-Rosie][Running Rosie]]
 
 ** Supported Interactions
-[[https://github.com/InstructoSoar/rosie/wiki/Language-Interactions][Language interactions]]
+[[https://github.com/soargroup/rosie/wiki/Language-Interactions][Language interactions]]
