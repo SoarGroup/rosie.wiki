@@ -23,7 +23,9 @@ python3 scons/scons.py all
 Set the same environment variables as above, except that SOAR_HOME will be set to `soar/out`
 
 # Pysoarlib
-If you want to use the Rosie python interface, you will need the [pysoarlib library](https://github.com/amininger/pysoarlib). Simply clone `https://github.com/amininger/pysoarlib` and add the parent directory to the `$PYTHONPATH`. Note that it requires Soar to be built with the sml_python targeting python 3 and SOAR_HOME on the PYTHONPATH. 
+If you want to use the Rosie python interface, you will need the [pysoarlib library](https://github.com/amininger/pysoarlib). 
+
+Simply clone `https://github.com/amininger/pysoarlib` and add the parent directory to the `$PYTHONPATH`. Note that it requires Soar to be built with the sml_python targeting python 3 and SOAR_HOME on the PYTHONPATH. 
 
 # Rosie
 ```
